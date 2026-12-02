@@ -33,8 +33,8 @@ export interface Question {
   prompt: string;
   /** Four answer options */
   options: [string, string, string, string];
-  /** Index of the correct option (0–3) */
-  correct: number;
+  /** Index of the correct option (0–3). OPTIONAL for P04 server-validated questions; engine `correctIndex` = -1 if absent. */
+  correct?: number;
   /** Emoji or image URL for medium-tier image questions */
   image?: string;
   /** Which difficulty tier this question belongs to */

@@ -9,3 +9,6 @@ export * from './scoring';
 export * from './raceState';
 export * from './srs';
 export * from './questionPicker';
+export * from './engine';
+export * from './grid';
+
