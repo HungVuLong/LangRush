@@ -59,7 +59,7 @@
       g.lineTo(trackRight, trackY);
       g.strokePath();
 
-      g.lineStyle(2, 0x2b5bd7, 0.6);
+      g.lineStyle(2, 0xf97316, 0.6);
       for (let i = 1; i <= TOTAL_CHECKPOINTS; i++) {
         const x = trackLeft + (trackWidth * i / (TOTAL_CHECKPOINTS + 1));
         g.beginPath();
@@ -78,11 +78,11 @@
 
       for (let i = 1; i <= TOTAL_CHECKPOINTS; i++) {
         const x = trackLeft + (trackWidth * i / (TOTAL_CHECKPOINTS + 1));
-        const marker = this.add.circle(x, trackY, 8, 0x2b5bd7, 0.6);
-        marker.setStrokeStyle(2, 0x2b5bd7);
+        const marker = this.add.circle(x, trackY, 8, 0xf97316, 0.6);
+        marker.setStrokeStyle(2, 0xf97316);
         const label = this.add.text(x, trackY - 25, `CP${i}`, {
           fontSize: '12px',
-          color: '#2b5bd7',
+          color: '#f97316',
           fontFamily: 'system-ui'
         }).setOrigin(0.5);
         this.checkpointMarkers.push({ marker, label, x, checkpoint: i });
@@ -130,11 +130,11 @@
           cp.marker.setFillStyle(0x1f7a4d, 1);
           cp.label.setColor('#1f7a4d');
         } else if (i === state.checkpoint) {
-          cp.marker.setFillStyle(0xff9800, 1);
-          cp.label.setColor('#ff9800');
+          cp.marker.setFillStyle(0xf59e0b, 1);
+          cp.label.setColor('#f59e0b');
         } else {
-          cp.marker.setFillStyle(0x2b5bd7, 0.6);
-          cp.label.setColor('#2b5bd7');
+          cp.marker.setFillStyle(0xf97316, 0.6);
+          cp.label.setColor('#f97316');
         }
       });
     }

@@ -1,0 +1,11 @@
+target/
+.env
+!.env.example
+firebase-service-account.json
+*.class
+.mvn/wrapper/maven-wrapper.jar
+
+build/
+.gradle/
+gradle-app.setting
+
