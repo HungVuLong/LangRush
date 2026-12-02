@@ -108,6 +108,7 @@ function App() {
             onLobby={() => setScreen('lobby')}
             onProfile={() => setScreen('profile')}
             onReview={() => setScreen('review')}
+            onGrid3D={() => setScreen('grid3d')}
           />
         )}
 
@@ -164,6 +165,7 @@ function App() {
 }
 
 export default App;
+
 
 
 

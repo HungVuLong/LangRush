@@ -6,9 +6,10 @@ interface HomeScreenProps {
   onLobby?: () => void;
   onProfile?: () => void;
   onReview?: () => void;
+  onGrid3D?: () => void;
 }
 
-export const HomeScreen: React.FC<HomeScreenProps> = ({ username, onStart, onLogout, onPrototype, onLobby, onProfile, onReview }) => {
+export const HomeScreen: React.FC<HomeScreenProps> = ({ username, onStart, onLogout, onPrototype, onLobby, onProfile, onReview, onGrid3D }) => {
   return (
     <div className="max-w-md mx-auto text-center">
       <div className="bg-white dark:bg-gray-800 rounded-xl shadow-sm border border-gray-200 dark:border-gray-700 p-8">
@@ -55,6 +56,9 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ username, onStart, onLog
               Spaced Repetition Review
             </button>
           )}
+          {onGrid3D && (
+            <button onClick={onGrid3D} className="w-full py-3 px-4 border rounded-lg">3D Grid Map</button>
+          )}
           <button
             onClick={onLogout}
             className="w-full py-3 px-4 border border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-300 font-medium rounded-lg hover:bg-gray-50 dark:hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-offset-2 dark:focus:ring-offset-gray-900"
@@ -66,5 +70,6 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ username, onStart, onLog
     </div>
   );
 };
+
 
 
